@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HustleCraft - Mixing Creativity with Dedication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">HustleCraft</div>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>HustleCraft</h1>
+    <p>Mixing Creativity with Dedication</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Kelechi, the founder of HustleCraft. I specialize in delivering professional freelancing services that mix creativity with dedication. My goal is to help individuals and businesses succeed through design, innovation, and hard work.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>My Services</h2>
+    <ul>
+      <li>🎨 Graphic Design</li>
+      <li>💻 Web Design & Development</li>
+      <li>✍ Content Writing</li>
+      <li>📱 Social Media Management</li>
+      <li>📊 Branding & Marketing</li>
+    </ul>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2>My Portfolio</h2>
+    <p>Some of my past works (samples below):</p>
+    <div class="gallery">
+      <img src="https://picsum.photos/300/200" alt="Project Sample">
+      <img src="https://picsum.photos/301/200" alt="Project Sample">
+      <img src="https://picsum.photos/302/200" alt="Project Sample">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📞 Phone: <a href="tel:08100205618">08100205618</a></p>
+    <form>
+      <input type="text" placeholder="Your Name" required><br><br>
+      <input type="email" placeholder="Your Email" required><br><br>
+      <textarea placeholder="Your Message" required></textarea><br><br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 HustleCraft | Designed by Kelechi</p>
+  </footer>
+
+</body>
+</html>
